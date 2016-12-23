@@ -52,7 +52,7 @@ Below are three examples of acceptable input for the GUI parser.
 	End.
 
 ##Example 2
-The indentations seen in Ex.1 and Ex. 3 are purely for the sake of readability. An input like the following with no indentations at the beginning of each line is still acceptable. 
+The indentations seen in Ex.1 are purely for the sake of readability. An input like the following with no indentations is still legal and acceptable. 
 
 	Window "Currency Converter" (300, 300) Layout Flow: 
 	Button "Convert To $"; 
@@ -77,19 +77,19 @@ The indentations seen in Ex.1 and Ex. 3 are purely for the sake of readability. 
 	End.
 
 #Example 3
-	WINDOW "Calculator" (200, 200) Layout Flow:
-	  Textfield 20;
-	  Panel Layout Grid(4, 3, 5, 5):
-	    Bultton "7";
-	    Button "8";
-	    Button "9";
-	    Button "4";
-	    Button "5";
-	    Button "6";
-	    Button "1";
-	    Button "2";
-	    Button "3";
-	    Label "";
-	    Button "0";
-	  End;
+	Window "Thermostat" (280, 200) Layout Flow:
+	Panel Layout Grid (2, 1, 5, 5):
+	Label "Current Temperature:";
+	Textfield 20;
+	End;
+	Panel Layout Grid (3, 2, 2, 0):
+	Group
+	Radio "Heat";
+	Radio "Cool";
+	Radio "Fan";
+	Radio "Off";
+	End;
+	Button "Raise Temp";
+	Button "Lower Temp";
+	End;
 	End.
