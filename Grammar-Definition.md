@@ -53,6 +53,7 @@ Below are three examples of acceptable input for the GUI parser.
 
 ##Example 2
 The indentations seen in Ex.1 and Ex. 3 are purely for the sake of readability. An input like the following with no indentations at the beginning of each line is still acceptable. 
+
 	Window "Currency Converter" (300, 300) Layout Flow: 
 	Button "Convert To $"; 
 	Textfield 20; 
