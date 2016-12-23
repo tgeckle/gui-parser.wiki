@@ -1,4 +1,4 @@
-###Definition
+#Definition
 
 The grammar of the accepted input for the parser is defined as follows:
 
@@ -30,3 +30,23 @@ The grammar of the accepted input for the parser is defined as follows:
     radio_button ::=
         Radio STRING ';'
 
+#Examples
+Below are three examples of acceptable input for the GUI parser.
+
+##Example 1
+	WINDOW "Calculator" (200, 200) Layout Flow:
+	  Textfield 20;
+	  Panel Layout Grid(4, 3, 5, 5):
+	    Button "7";
+	    Button "8";
+	    Button "9";
+	    Button "4";
+	    Button "5";
+	    Button "6";
+	    Button "1";
+	    Button "2";
+	    Button "3";
+	    Label "";
+	    Button "0";
+	  End;
+	End.
